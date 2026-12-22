@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>THE ONE FIDÉLITÉ</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:white;font-family:Arial,sans-serif}
+header{background:#181818;text-align:center;padding:30px 15px;border-bottom:2px solid #d71920}
+header h1{margin:0;font-size:27px;letter-spacing:1px}
+header p{color:#ccc;margin:8px 0 0}
+main{max-width:480px;margin:auto;padding:22px}
+.card{background:#1b1b1b;border:1px solid #333;border-radius:18px;padding:22px;margin-bottom:20px}
+h2{margin-top:0}
+input,button{width:100%;padding:15px;margin:8px 0;border-radius:10px;font-size:16px}
+input{background:#111;color:white;border:1px solid #555}
+button{background:#d71920;color:white;border:0;font-weight:bold}
+.points{text-align:center;padding:25px}
+.points strong{font-size:54px;color:#ed252c}
+.small{color:#aaa;font-size:13px;text-align:center}
+.reward{border:1px solid #d71920;border-radius:12px;padding:15px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>THE ONE FIDÉLITÉ</h1>
+<p>Votre fidélité mérite une récompense ❤️</p>
+</header>
+<main>
+<section class="card">
+<h2>Créer mon compte</h2>
+<input id="prenom" placeholder="Prénom">
+<input id="nom" placeholder="Nom">
+<input id="telephone" type="tel" placeholder="Téléphone">
+<button onclick="inscription()">M'inscrire</button>
+<p class="small">Bienvenue dans le programme fidélité THE ONE LIBRAIRIE.</p>
+</section>
+
+<section class="card points">
+<h2>Ma carte fidélité</h2>
+<strong id="points">0</strong>
+<p>POINTS FIDÉLITÉ</p>
+<div class="reward">
+<b>🎁 100 points = 5 € de réduction</b>
+</div>
+<p class="small">1 € dépensé = 1 point</p>
+</section>
+</main>
+<script>
+function inscription(){
+ const prenom=document.getElementById('prenom').value.trim();
+ const nom=document.getElementById('nom').value.trim();
+ const telephone=document.getElementById('telephone').value.trim();
+ if(!prenom||!nom||!telephone){
+ alert("Merci de remplir les trois champs.");
+ return;
+ }
+ alert("Merci "+prenom+" ! La connexion à la base de données sera ajoutée à l'étape suivante.");
+}
+</script>
+</body>
+</html>
